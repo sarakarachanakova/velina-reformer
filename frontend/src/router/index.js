@@ -38,6 +38,12 @@ const routes = [
     meta: { title: 'Настани | Велина Реформер' },
   },
   {
+    path: '/events/paris',
+    name: 'event-paris',
+    component: () => import('../views/ParisEventView.vue'),
+    meta: { title: 'Пилатес во Париз | Велина Реформер' },
+  },
+  {
     path: '/contact',
     name: 'contact',
     component: () => import('../views/ContactView.vue'),

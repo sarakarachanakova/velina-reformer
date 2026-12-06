@@ -13,6 +13,7 @@ const heroPhoto = computed(() => photos.value[0] || null)
 const thumbPhotos = computed(() => photos.value.slice(1))
 
 const formattedDate = computed(() => {
+  if (props.event.dateLabel) return props.event.dateLabel
   if (!props.event.date) return ''
   const parsed = new Date(props.event.date)
   if (Number.isNaN(parsed.getTime())) return ''
@@ -67,6 +68,9 @@ function closePhoto() {
       <span v-if="formattedDate" class="event-card__date">{{ formattedDate }}</span>
       <h3>{{ event.title }}</h3>
       <p v-if="event.description">{{ event.description }}</p>
+      <router-link v-if="event.link" :to="event.link" class="btn event-card__link">
+        Погледнете ја целата приказна
+      </router-link>
     </div>
   </article>
 
@@ -175,6 +179,10 @@ function closePhoto() {
 
 .event-card__body p {
   font-size: 0.95rem;
+}
+
+.event-card__link {
+  margin-top: var(--space-sm);
 }
 
 .event-lightbox {
