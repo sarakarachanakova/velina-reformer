@@ -18,6 +18,26 @@
 
 export const events = [
   {
+    // Has its own full story page (src/views/ParisEventView.vue, copy in
+    // src/content/parisEvent.js). `link` adds a button to that page on the
+    // card; `dateLabel` overrides the formatted `date` for multi-day events.
+    id: 7,
+    title: 'Velina во Париз',
+    date: '2026-11-12',
+    dateLabel: '12 – 15 ноември 2026',
+    description:
+      'Четири дена во Париз со нашата заедница: пилатес на тревата пред Ајфеловата кула и пилатес на палубата на брод додека пловевме по Сена.',
+    link: '/events/paris',
+    images: [
+      { url: '/events/event%207%20paris/hero.webp', alt: 'Пилатес пред Ајфеловата кула — целата група' },
+      { url: '/events/event%207%20paris/eiffel-1.webp', alt: 'Вежби на тревата пред Ајфеловата кула' },
+      { url: '/events/event%207%20paris/cruise-3.webp', alt: 'Пилатес на палубата на брод по Сена' },
+      { url: '/events/event%207%20paris/eiffel-group.webp', alt: 'Заедничка фотографија на Шан де Марс' },
+      { url: '/events/event%207%20paris/cruise-2.webp', alt: 'Чучњеви на палубата додека бродот плови' },
+    ],
+    sort_order: 0,
+  },
+  {
     id: 1,
     title: 'Velina x HUMN',
     date: null,

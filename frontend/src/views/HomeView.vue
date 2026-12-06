@@ -16,7 +16,7 @@ const page = pages.home
 const instructors = allInstructors.slice(0, 3)
 const galleryImages = gallery.slice(0, 12)
 // Featured on the landing page by id, independent of the order on /events.
-const FEATURED_EVENT_ID = 2
+const FEATURED_EVENT_ID = 7
 const events = allEvents.filter((event) => event.id === FEATURED_EVENT_ID)
 </script>
 
